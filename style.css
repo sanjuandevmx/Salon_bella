@@ -1,0 +1,44 @@
+header {
+    background-color: orangered;
+}
+
+header h1 {
+    color: white;
+    font-family: fantasy;
+}
+
+.hero-title{
+
+    color: orangered;
+
+}
+.hero-text{
+    color: orange;
+}
+.feature-section-title, .feat-title{   color: orangered;
+}
+.feature-section-text{
+    color: orange;
+}
+
+.feature-icon-small img{
+    width: 200px;
+    height: 250px;
+}
+.bi-telephone-fill{
+  color: orange;  
+  width: 100px;
+  height: 200px;
+}
+
+.bi-envelope-fill{
+    color: orange;
+    width: 100px;
+    height: 200px;
+}
+
+.bi-geo-alt-fill{
+    width: 100px;
+    height: 200px;
+    color: orange;
+}
